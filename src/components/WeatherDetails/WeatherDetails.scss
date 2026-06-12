@@ -1,0 +1,15 @@
+.details-card {
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.section-title {
+  font-weight: 700 !important;
+  margin-bottom: 14px !important;
+}
+
+.details-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}

@@ -1,0 +1,15 @@
+.header-toolbar {
+  display: flex;
+  justify-content: space-between;
+  min-height: 72px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-title {
+  font-weight: 700 !important;
+}

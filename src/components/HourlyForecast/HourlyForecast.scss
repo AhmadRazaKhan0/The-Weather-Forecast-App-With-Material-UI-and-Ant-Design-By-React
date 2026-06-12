@@ -1,0 +1,28 @@
+.forecast-card {
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.section-title {
+  font-weight: 700 !important;
+  margin-bottom: 14px !important;
+}
+
+.forecast-scroll {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.forecast-item {
+  min-width: 90px;
+  text-align: center;
+  padding: 10px 8px;
+  border-radius: 12px;
+  background: rgba(127, 127, 127, 0.08);
+}
+
+.forecast-temp {
+  font-weight: 700;
+}

@@ -1,0 +1,32 @@
+.forecast-card {
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.section-title {
+  font-weight: 700 !important;
+  margin-bottom: 14px !important;
+}
+
+.weekly-list {
+  display: grid;
+  gap: 12px;
+}
+
+.weekly-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(127, 127, 127, 0.08);
+}
+
+.day-name {
+  min-width: 60px;
+  font-weight: 600;
+}
+
+.forecast-temp {
+  font-weight: 700;
+}
